@@ -1,0 +1,35 @@
+@cor-primaria: #3498db;
+@cor-fundo: #f2f2f2;
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: @cor-fundo;
+}
+
+.container {
+    width: 300px;
+    margin: 100px auto;
+    padding: 20px;
+    background-color: white;
+    text-align: center;
+    border-radius: 8px;
+
+button {
+    margin-top: 16px;
+    padding: 8px 16px;
+    border: none;
+    background-color: @cor-primaria;
+    color: white;
+    cursor: pointer;
+
+    &:hover {
+        background-color: darken(@cor-primaria, 10%);
+    }
+}
+}
